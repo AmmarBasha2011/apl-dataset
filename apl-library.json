@@ -1,0 +1,20 @@
+{
+  "name": "dataset",
+  "package": "dataset",
+  "version": "1.0.0",
+  "title": "مكتبة dataset — قاعدة بيانات بسيطة فوق SQL للغة APL",
+  "description": "قاعدة بيانات بسيطة فوق SQL. كلمات عربية للغة APL تلف حزمة dataset.",
+  "entry": "dataset_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dataset"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dataset"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dataset"
+}
