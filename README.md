@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة dataset للغة APL
 
 قاعدة بيانات بسيطة فوق SQL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dataset`.
